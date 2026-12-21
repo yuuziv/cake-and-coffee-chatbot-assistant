@@ -1,0 +1,147 @@
+{
+  "approvedHeroReuse": "../pixel-cafe/README.md",
+  "businessMedia": "API cover.url only, never these assets",
+  "assets": [
+    {
+      "file": "brand-emblem.webp",
+      "source": "generated isolated pixel sprite sheet 08e9ce91; cropped transparent quadrant; lossless WebP; binary alpha normalization removes generator translucent edge noise (no recoloring); nearest-neighbor export bounded to <=2x rendered size",
+      "purpose": "Decorative cup-and-cake emblem; explicitly labelled illustration for missing product photographs",
+      "bytes": 40306,
+      "dimensions": [
+        256,
+        148
+      ],
+      "usedIn": "ImageWithFallback missing/broken media on Home/Detail/Cart (not business content)"
+    },
+    {
+      "file": "cake.svg",
+      "source": "purpose-built stepped SVG",
+      "purpose": "Cake button icon",
+      "bytes": 243,
+      "usedIn": "PixelCafeHero cake CTA"
+    },
+    {
+      "file": "celebration.webp",
+      "source": "generated isolated pixel sprite sheet 08e9ce91; cropped transparent quadrant; lossless WebP; binary alpha normalization removes generator translucent edge noise (no recoloring); nearest-neighbor export bounded to <=2x rendered size",
+      "purpose": "Decorative celebration cake, pedestal, flowers and bow; never business product media",
+      "bytes": 139952,
+      "dimensions": [
+        394,
+        440
+      ],
+      "usedIn": "HomePage promotional card"
+    },
+    {
+      "file": "flower.svg",
+      "source": "purpose-built stepped SVG",
+      "purpose": "Small pixel floral ornament",
+      "bytes": 400,
+      "usedIn": "HomePage promotion; current shell uses inline ShellIcon"
+    },
+    {
+      "file": "leaf.svg",
+      "source": "purpose-built stepped SVG",
+      "purpose": "Green leaf section icon",
+      "bytes": 252,
+      "usedIn": "HomePage featured heading"
+    },
+    {
+      "file": "ornament.svg",
+      "source": "purpose-built stepped SVG",
+      "purpose": "Cream pixel cat head, diamonds and rules",
+      "bytes": 350,
+      "usedIn": "PixelCafeHero homepage overlay"
+    },
+    {
+      "file": "potted-foliage.webp",
+      "source": "generated isolated pixel sprite sheet 08e9ce91; cropped transparent quadrant; lossless WebP; binary alpha normalization removes generator translucent edge noise (no recoloring); nearest-neighbor export bounded to <=2x rendered size",
+      "purpose": "Potted plants, ivy and flowers",
+      "bytes": 87576,
+      "dimensions": [
+        300,
+        277
+      ],
+      "usedIn": "Historical footer artwork retained for design/provenance; current shell uses ../site-shell/reference-atlas.png"
+    },
+    {
+      "file": "sleeping-cat-books.webp",
+      "source": "generated isolated pixel sprite sheet 08e9ce91; cropped transparent quadrant; lossless WebP; binary alpha normalization removes generator translucent edge noise (no recoloring); nearest-neighbor export bounded to <=2x rendered size",
+      "purpose": "Sleeping cat, cushion and vintage books",
+      "bytes": 90892,
+      "dimensions": [
+        400,
+        249
+      ],
+      "usedIn": "Historical footer artwork retained for design/provenance; current shell uses ../site-shell/reference-atlas.png"
+    },
+    {
+      "file": "vintage-frame.svg",
+      "source": "purpose-built stepped SVG",
+      "purpose": "Stepped parchment double border",
+      "bytes": 445,
+      "usedIn": "homepage.css product, promotion and auth frames"
+    },
+    {
+      "file": "ribbon.svg",
+      "source": "purpose-built stepped pixel SVG, visual-validation refinement",
+      "purpose": "Pixel bow in promotional corner",
+      "bytes": 458,
+      "usedIn": "HomePage promotional card"
+    }
+  ],
+  "reused": [
+    {
+      "file": "../pixel-cafe/approved-far.webp",
+      "source": "Previously owner-approved parallax artwork; unchanged in this slice",
+      "usedIn": "PixelCafeHero shared scene"
+    },
+    {
+      "file": "../pixel-cafe/approved-cafe-layer.webp",
+      "source": "Previously owner-approved parallax artwork; unchanged in this slice",
+      "usedIn": "PixelCafeHero shared scene"
+    },
+    {
+      "file": "../pixel-cafe/approved-foreground.webp",
+      "source": "Previously owner-approved parallax artwork; unchanged in this slice",
+      "usedIn": "PixelCafeHero shared scene"
+    },
+    {
+      "file": "../pixel-cafe/black-cat-poses.webp",
+      "source": "Previously owner-approved parallax artwork; unchanged in this slice",
+      "usedIn": "PixelCafeHero shared scene"
+    },
+    {
+      "file": "../menu-pixel/ivy-left.webp",
+      "source": "Owner-approved PR #116 independent left sprite",
+      "usedIn": "Historical header artwork retained for design/provenance; current shell uses ../site-shell/reference-atlas.png"
+    },
+    {
+      "file": "../menu-pixel/ivy-right.webp",
+      "source": "Owner-approved PR #116 independent right sprite, not mirrored",
+      "usedIn": "Historical header artwork retained for design/provenance; current shell uses ../site-shell/reference-atlas.png"
+    }
+  ],
+  "sharedIcons": {
+    "source": "src/shared/ui/PixelIcon.tsx (existing stepped SVG paths)",
+    "names": [
+      "cup",
+      "menu",
+      "cart",
+      "arrow",
+      "spark"
+    ],
+    "usedIn": [
+      "Navigation",
+      "Hero CTA",
+      "Featured quick-add",
+      "Image fallback",
+      "Existing Catalog/Detail/Cart"
+    ]
+  },
+  "fonts": {
+    "display": "VT323 latin + Vietnamese, local @fontsource package",
+    "body": "Be Vietnam Pro latin + Vietnamese, local @fontsource package",
+    "legacyOtherPages": "Lora unchanged",
+    "licenses": "public/licenses"
+  }
+}

@@ -1,0 +1,118 @@
+/* Scoped V55 operational screens; preserve the Cozy palette and native controls. */
+.delivery-inquiry-detail, .bo-operational-tables {
+  --ops-ink: #293d30;
+  --ops-muted: #58665b;
+  --ops-line: #d6ddd2;
+  --ops-paper: #fffdf8;
+  --ops-head: #e7eee1;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  color: var(--ops-ink);
+  min-width: 0;
+}
+.delivery-inquiry-detail .bo-panel, .bo-operational-tables .bo-panel {
+  background: var(--ops-paper);
+  border: 1px solid var(--ops-line);
+  border-radius: 12px;
+  box-shadow: 0 2px 7px #283b2910;
+  overflow: hidden;
+}
+.delivery-inquiry-detail .bo-panel-head, .bo-operational-tables .bo-panel-head {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--ops-line);
+  flex-wrap: wrap;
+}
+.delivery-inquiry-detail .bo-panel h2, .bo-operational-tables .bo-panel h2 {
+  font: 700 19px/1.4 "Be Vietnam Pro", system-ui, sans-serif;
+  color: var(--ops-ink);
+}
+.delivery-inquiry-detail .bo-table-scroll, .bo-operational-tables .bo-table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.delivery-inquiry-detail .bo-table-scroll table, .bo-operational-tables .bo-table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 13px/1.55 "Be Vietnam Pro", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+.delivery-inquiry-detail .bo-table-scroll table { min-width: 430px; }
+.bo-operational-tables .bo-table-scroll table { min-width: 760px; }
+.delivery-inquiry-detail .bo-table-scroll th, .bo-operational-tables .bo-table-scroll th {
+  background: var(--ops-head);
+  color: var(--ops-ink);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ops-line);
+  white-space: normal;
+}
+.delivery-inquiry-detail .bo-table-scroll td, .bo-operational-tables .bo-table-scroll td {
+  vertical-align: top;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ops-line);
+  overflow-wrap: anywhere;
+}
+.delivery-inquiry-detail .bo-table-scroll tbody tr:nth-child(even),
+.bo-operational-tables .bo-table-scroll tbody tr:nth-child(even) { background: #f6f8f3; }
+.delivery-inquiry-detail .bo-table-scroll tbody tr:hover,
+.bo-operational-tables .bo-table-scroll tbody tr:hover { background: #edf2e8; }
+.delivery-inquiry-detail .bo-table-scroll small, .bo-operational-tables .bo-table-scroll small {
+  display: block; color: var(--ops-muted); font-size: 11px; margin-top: 4px;
+}
+.bo-operational-tables .bo-filters {
+  display: flex; align-items: end; gap: 12px; flex-wrap: wrap;
+  background: var(--ops-paper); border: 1px solid var(--ops-line); border-radius: 12px;
+}
+.bo-operational-tables .bo-filters label { flex: 1 1 125px; font-size: 12px; font-weight: 600; }
+.bo-operational-tables .bo-filters input, .bo-operational-tables .bo-filters select { max-width: none; border-radius: 7px; }
+.bo-operational-tables .bo-table-scroll .bo-btn { font-size: 12px; min-height: 36px; border-radius: 7px; white-space: normal; }
+.bo-operational-tables .bo-work-status {
+  display: inline-block; background: var(--ops-head); color: #304c34;
+  border: 1px solid #c6d4c2; border-radius: 6px; padding: 3px 8px; font-size: 12px; font-weight: 600;
+}
+.bo-operational-tables .bo-queue-table td:last-child { min-width: 240px; }
+.bo-operational-tables .bo-queue-table td:nth-child(3) { min-width: 145px; }
+.bo-operational-tables .bo-queue-table .mvp-action {
+  margin: 0 0 8px; padding: 0; border: 0; background: transparent;
+  display: grid; gap: 8px; box-shadow: none;
+}
+.bo-operational-tables .bo-queue-table .mvp-action fieldset { min-width: 0; }
+.bo-operational-tables .bo-queue-table .mvp-action label,
+.delivery-inquiry-detail .bo-action label:has(input[type=checkbox]) {
+  display: flex; align-items: flex-start; gap: 8px; font-size: 12px;
+}
+.bo-operational-tables .bo-queue-table .mvp-action button { white-space: normal; min-height: 38px; }
+.delivery-inquiry-detail { font-size: 14px; line-height: 1.55; }
+.delivery-inquiry-detail .bo-panel { margin: 0; }
+.delivery-inquiry-detail .inquiry-content { padding: 16px 20px 20px; display: grid; gap: 14px; min-width: 0; }
+.delivery-inquiry-detail .inquiry-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.delivery-inquiry-detail .inquiry-toolbar button { padding: 7px 14px; border: 1px solid #aebdaa; border-radius: 7px; background: #fffdf8; color: var(--ops-ink); font: inherit; }
+.delivery-inquiry-detail .inquiry-state { margin: 0; font-size: 16px; color: #304c34; }
+.delivery-inquiry-detail .inquiry-progress { margin: 0; background: var(--ops-head); padding: 10px 12px; border-radius: 7px; font-size: 12px; }
+.delivery-inquiry-detail .inquiry-address { padding: 12px 14px; border: 1px solid var(--ops-line); border-radius: 8px; overflow-wrap: anywhere; }
+.delivery-inquiry-detail .inquiry-address p { margin: 3px 0; }
+.delivery-inquiry-detail .bo-table-scroll { border: 1px solid var(--ops-line); border-radius: 8px; }
+.delivery-inquiry-detail .bo-table-scroll th:nth-child(2), .delivery-inquiry-detail .bo-table-scroll td:nth-child(2) { text-align: center; }
+.delivery-inquiry-detail .bo-table-scroll th:last-child, .delivery-inquiry-detail .bo-table-scroll td:last-child { text-align: right; }
+.delivery-inquiry-detail .inquiry-totals {
+  margin: 0; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  border: 1px solid var(--ops-line); border-radius: 8px; overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.delivery-inquiry-detail .inquiry-totals > * { margin: 0; padding: 10px 12px; border-bottom: 1px solid var(--ops-line); overflow-wrap: anywhere; }
+.delivery-inquiry-detail .inquiry-totals dt { background: #f1f5ed; color: var(--ops-muted); }
+.delivery-inquiry-detail .inquiry-totals dd { text-align: right; font-weight: 600; }
+.delivery-inquiry-detail .inquiry-totals .inquiry-total { background: var(--ops-head); color: var(--ops-ink); font-weight: 700; font-size: 16px; }
+.delivery-inquiry-detail .inquiry-actions { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px; }
+.delivery-inquiry-detail .inquiry-actions .bo-action { padding: 12px; border: 1px solid var(--ops-line); border-radius: 8px; flex: 1 1 240px; min-width: 0; }
+.delivery-inquiry-detail .bo-action fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.delivery-inquiry-detail .bo-action button { white-space: normal; }
+.delivery-inquiry-detail .bo-action .bo-primary { background: #405f3d; color: white; border: 1px solid #405f3d; padding: 10px 14px; border-radius: 7px; font: 600 13px/1.4 "Be Vietnam Pro", system-ui, sans-serif; }
+.delivery-inquiry-detail :focus-visible, .bo-operational-tables :focus-visible { outline: 3px solid #956b35; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .delivery-inquiry-detail .inquiry-content { padding: 12px; gap: 12px; }
+  .delivery-inquiry-detail .inquiry-totals > * { padding: 9px; font-size: 12px; }
+  .delivery-inquiry-detail .inquiry-actions { flex-direction: column; align-items: stretch; }
+  .delivery-inquiry-detail .inquiry-actions .bo-action { flex-basis: auto; }
+}

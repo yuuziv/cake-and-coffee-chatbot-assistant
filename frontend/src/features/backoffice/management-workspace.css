@@ -1,0 +1,89 @@
+.bo-management .bo-sidebar { scrollbar-color: #b5a180 #253b50; }
+.bo-management .bo-nav { min-height: 40px; margin-block: 2px; font-size: 13px; }
+.bo-management .bo-brand { padding-block: 18px; }
+.bo-management .bo-sidebar nav { padding-bottom: 6px; }
+.bo-management .bo-sidebar-art { height: clamp(68px, 14vh, 140px); }
+.bo-management .bo-identity > span { overflow: hidden; text-overflow: ellipsis; }
+.bo-management .bo-content > .bo-catalog { padding: clamp(12px, 2vw, 28px); border: 1px solid #c8ad88; border-radius: 8px; }
+.bo-management :is(.bo-page-title, .bo-illustrated-banner) h1 { font-family: var(--font-body); }
+
+.bo-management .bo-flow b { color: #914537; }
+.bo-management :is(.bo-primary,.manager-shell .button--primary) { background: var(--color-brand); color: #fff9e9; border-color: var(--color-brand); }
+.bo-management :is(.bo-primary,.manager-shell .button--primary):hover:not(:disabled) { background: var(--color-brand-hover); }
+.bo-management :is(input:not([type=checkbox]),select,textarea) { border-color: #a58c69; border-radius: 5px; }
+.bo-management .bo-stat-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-bottom: 16px; }
+.bo-management .bo-stat-grid .bo-panel { margin: 0; }
+.bo-management .bo-stat-grid .bo-panel-head { background: transparent; color: var(--staff-ink); padding-bottom: 4px; }
+.bo-management .bo-stat-grid .bo-panel-head h2 { font: 700 14px/1.35 "Be Vietnam Pro", sans-serif; }
+.bo-management .bo-stat-grid .bo-panel > strong { font-size: clamp(26px,3vw,39px); }
+.bo-management .bo-stat-grid .bo-panel > p { font-size: 12px; }
+.bo-illustrated-banner {
+  margin-bottom: var(--space-4);
+  border-bottom: 1px solid var(--ui-line);
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-2) 0 var(--space-4);
+}
+.bo-illustrated-banner .bo-page-title { margin: 0; }
+.bo-illustrated-banner h1 { overflow-wrap: anywhere; }
+.bo-illustrated-banner img { width: clamp(64px, 11vw, 128px); height: 84px; object-fit: contain; }
+.bo-illustrated-banner .bo-btn { margin-top: 12px; }
+.bo-shortcuts { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,150px),1fr)); gap: 10px; margin-bottom: 18px; }
+.bo-management .bo-shortcut { justify-content: start; padding: 12px; min-width: 0; }
+.bo-shortcut svg { width: 20px; height: 20px; flex: none; }
+
+.bo-management .manager-shell :is(h1,h2,h3) { color: var(--staff-ink); }
+.bo-management .manager-shell__nav a { border-color: #b5a180; border-radius: 5px; }
+.bo-management .manager-shell__nav a[aria-current=page] { background: var(--staff-coral); color: #251f20; border-color: #a83e32; }
+.bo-management :is(.manager-card,.manager-units,.manager-product-detail,.manager-overview__shortcut,.mvp-card) { border-color: #b5a180; border-radius: 8px; background: #fff6e2; }
+.bo-management :is(.manager-category-form,.manager-product-edit,.manager-variant-form,.manager-image-form) { border-color: #b5a180; background: #fff5e3; border-radius: 7px; }
+.bo-management .manager-shell .bo-panel-head h2 { color: inherit; }
+.bo-management .manager-shell .bo-table-scroll table th { background: #efe2c5; color: var(--staff-ink); }
+.bo-management .manager-shell .manager-pagination { padding: 0 15px 15px; justify-content: end; }
+.bo-management .manager-shell .manager-overview__shortcuts { grid-template-columns: repeat(auto-fit,minmax(min(100%,158px),1fr)); }
+.bo-management .manager-shell .manager-status--draft { background: #fae3b3; color: #6c451f; }
+.bo-management .manager-shell .manager-status--published { background: #e4edca; color: #36552e; }
+.bo-management .manager-shell .manager-status--unpublished { background: #eee8dd; color: #4b4743; }
+@media (max-width: 760px) {
+  .bo-management .bo-identity { display: inline-flex; max-width: min(29vw,150px); }
+  .bo-management .bo-stat-grid { grid-template-columns: minmax(0,1fr); }
+  .bo-illustrated-banner { grid-template-columns: minmax(0,1fr); min-height: 0; background-size: auto 32px; }
+  .bo-illustrated-banner img { display: none; }
+}
+.bo-management .manager-shell .bo-table-scroll th[scope=row] {
+  background: transparent;
+  white-space: normal;
+  max-width: 240px;
+}
+.bo-revenue { margin: 0; padding: 14px; }
+.bo-revenue figcaption { margin-bottom: 4px; font-weight: 600; }
+.bo-revenue-plot { display: flex; align-items: stretch; min-width: 0; }
+.bo-revenue-plot svg { flex: 1; min-width: 0; }
+.bo-revenue-scale { display: flex; flex-direction: column; justify-content: space-between; padding-block: 0.25em 1.8em; font-size: 11px; }
+@media (max-width: 450px) {
+  .bo-revenue-scale { font-size: 9px; }
+  .bo-revenue { padding-inline: 8px; }
+}
+.bo-management .bo-breadcrumb { min-width: 0; overflow-wrap: anywhere; }
+.bo-management .bo-topbar .bo-badge { flex: none; }
+.bo-management .manager-shell__nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.bo-management .bo-nav:focus-visible { position: relative; z-index: 1; }
+.bo-management .manager-shell .manager-shell__nav a[aria-current=page] {
+  background: var(--staff-coral);
+  color: #251f20;
+  border-color: #a83e32;
+}
+.bo-management .bo-ops th { white-space: normal; overflow-wrap: anywhere; }
+@media (min-width: 1100px) {
+  .bo-management .bo-ops .bo-table-scroll table { min-width: 0; }
+  .bo-management .bo-ops .bo-table-scroll :is(th, td) { padding-inline: 8px; }
+}
+.bo-management .bo-ops > div { min-width: 0; }
+@media (max-width: 990px) {
+  .bo-management .bo-ops { grid-template-columns: minmax(0,1fr); }
+}
+.bo-management .manager-shell :is(.button, button:not(.bo-btn), input:not([type=checkbox]):not([type=radio]), select, textarea) {
+  min-height: 44px;
+}

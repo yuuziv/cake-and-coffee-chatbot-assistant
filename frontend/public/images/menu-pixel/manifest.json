@@ -1,0 +1,102 @@
+{
+  "name": "Coffee & Cake - Cozy Pixel Menu Artwork",
+  "version": "2026-11-05",
+  "assetCount": 14,
+  "totalWebpBytes": 226924,
+  "licenseNote": "Original images generated for this project in this ChatGPT conversation.",
+  "runtimeNote": "Decorative/illustrative artwork only; do not substitute generated item icons for real Catalog API product media without an explicitly labeled illustration fallback.",
+  "sourceNote": "Original high-resolution transparent sprite sheet is archived in the owner-delivered DoanCNPM_Cozy_Pixel_Assets_20261105.zip; do not deploy the full sheet.",
+  "assets": [
+    {
+      "file": "ivy-left.webp",
+      "gitBlobSha": "a786d3fae7e0038796e97218f2bf4fb166d529e8",
+      "bytes": 43912,
+      "role": "decorative-header-ivy",
+      "description": "Reference-guided left corner: cream-edged heart leaves, white blossoms and a long irregular descending vine over a short wooden supporting branch.",
+      "width": 385,
+      "height": 384
+    },
+    {
+      "file": "ivy-right.webp",
+      "gitBlobSha": "ae7e9c97d6ddac54862015384f799ecd268e3a2b",
+      "bytes": 47570,
+      "role": "decorative-header-ivy",
+      "description": "Reference-guided asymmetric right corner with a differently arranged canopy, white blossoms and a long irregular descending vine over a short wooden supporting branch.",
+      "width": 404,
+      "height": 384
+    },
+    {
+      "file": "ivy-center.webp",
+      "gitBlobSha": "5b17893d5f1443158005d0f39d6ce6d79cc72f95",
+      "bytes": 3892,
+      "role": "decorative-ivy"
+    },
+    {
+      "file": "item-matcha-latte.webp",
+      "gitBlobSha": "b4751b4e5677dd01f45345db4a31d198e0c6b693",
+      "bytes": 10754,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-cafe-latte.webp",
+      "gitBlobSha": "0571d795427c360a8e6b47dbbc05a4760c8534d6",
+      "bytes": 10036,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-iced-coffee.webp",
+      "gitBlobSha": "72076e417dad0305dbc1d6af15d288fa0c1a58a9",
+      "bytes": 11168,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-fruit-tea.webp",
+      "gitBlobSha": "8c30c546e1fc248d6725e07911f165c877d11bcc",
+      "bytes": 12790,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-afternoon-tea.webp",
+      "gitBlobSha": "482748ad8b05147e2e36bdbc2bc03dce2052b2e5",
+      "bytes": 16662,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-strawberry-slice.webp",
+      "gitBlobSha": "f3d0d4ac65992ddeb37d02f66309fbba7cefc6b5",
+      "bytes": 10392,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-matcha-roll.webp",
+      "gitBlobSha": "a93aed7aa91874a6b1051ec67184683b049d3a26",
+      "bytes": 9858,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-blueberry-cheesecake.webp",
+      "gitBlobSha": "01e6fa753b85cd5d9f3bfc4885abcbfcca03a817",
+      "bytes": 11140,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-chocolate-cake.webp",
+      "gitBlobSha": "faca59ffaea82b6b009a6fefb725e94ef1dcaeb8",
+      "bytes": 10366,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-fruit-tart.webp",
+      "gitBlobSha": "c8e14420b56d091d533f48e66b598bc897200628",
+      "bytes": 10180,
+      "role": "illustrative-menu-item"
+    },
+    {
+      "file": "item-celebration-cake.webp",
+      "gitBlobSha": "c52cea30bdbfb5196b4b8043539ea905900d8bed",
+      "bytes": 18204,
+      "role": "illustrative-menu-item"
+    }
+  ],
+  "updatedIvySource": "2026-11-05 owner-approved replacement image: đồ_trang_trí_ivy_gỗ_pixel_art_quán_cà_phê.png; replaces earlier atlas ivy-left/right only. The original ZIP contains older ivy, not the two active versions."
+}

@@ -1,0 +1,153 @@
+.customer-account-layout {
+  display: grid;
+  grid-template-columns: minmax(170px, 200px) minmax(0, 1fr);
+  gap: clamp(var(--space-3), 2vw, var(--space-6));
+  align-items: start;
+  max-width: var(--customer-content-max);
+  margin-inline: auto;
+}
+
+.customer-account-content { min-width: 0; }
+
+.customer-account-nav {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--customer-card-radius);
+  background: var(--color-surface);
+}
+.site-shell .customer-account-nav a {
+  min-width: 0;
+  min-height: var(--customer-target);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--customer-control-radius);
+  color: var(--color-text);
+  font: 600 var(--text-small)/1.4 var(--font-body);
+  text-decoration: none;
+}
+.customer-account-nav svg { width: 20px; height: 20px; flex: none; }
+.site-shell .customer-account-nav a:hover { background: var(--color-surface-muted); }
+.site-shell .customer-account-nav a[aria-current="page"] { background: var(--color-brand); color: var(--color-surface); }
+
+.customer-profile > h2 {
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+.customer-profile-body {
+  display: grid;
+  grid-template-columns: clamp(68px, 8vw, 112px) minmax(0, 1fr) clamp(96px, 14vw, 168px);
+  align-items: start;
+  gap: clamp(var(--space-3), 2.5vw, var(--space-8));
+  padding-block: var(--space-4);
+}
+.customer-profile-body form { display: grid; gap: var(--space-4); min-width: 0; max-width: 29rem; }
+.customer-profile-body .customer-profile-avatar {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  padding: var(--space-2);
+  object-fit: contain;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+}
+.customer-profile-art { align-self: center; width: 100%; height: auto; }
+.cozy-v2-page .customer-profile-body .field { gap: var(--space-1); }
+.cozy-v2-page .customer-profile-body .field label { margin: 0; }
+.customer-profile-body .field__hint { color: var(--color-text-muted); }
+.customer-profile-body .button { justify-self: start; }
+.customer-form-feedback {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-brand);
+  background: var(--color-surface-muted);
+  border-radius: var(--customer-control-radius);
+  font-size: var(--text-small);
+}
+.customer-form-feedback[data-error="true"] { color: var(--color-danger); background: #fae7dc; }
+
+.customer-addresses .cr-grid { grid-template-columns: minmax(0, 1fr) minmax(160px, 23%); }
+.customer-addresses .cr-breadcrumb { margin-bottom: var(--space-3); }
+
+/* Standalone address book */
+.address-book { display: grid; gap: var(--space-3); }
+.address-book .cr-section-title { margin: 0; }
+.address-intro { color: var(--color-text-muted); font-size: .875rem; }
+.address-book .address-toolbar { margin: 0 0 var(--space-1); }
+.address-book .address-editor { margin: 0; }
+.address-empty {
+  padding: var(--space-6) var(--space-4);
+  border: 1px dashed var(--color-control-border);
+  border-radius: var(--customer-card-radius);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+.address-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.address-card {
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--customer-card-radius);
+  background: var(--color-surface);
+}
+.address-card[data-default="true"] {
+  border-color: var(--color-control-border);
+  box-shadow: inset 3px 0 var(--color-brand-warm);
+}
+.address-card-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.address-card-header .cr-thumb { width: 36px; height: 36px; flex: none; }
+.site-shell .address-card-header h3 { font: 600 1rem/1.4 var(--font-body); letter-spacing: 0; }
+.address-card-details {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  font-size: .875rem;
+}
+.address-card-details > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--space-2); }
+.address-card-details dt { color: var(--color-text-muted); }
+.address-card-details dd { margin: 0; }
+.address-book .address-card-actions {
+  margin: 0;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-border);
+}
+@media (max-width: 480px) {
+  .address-card { padding: var(--space-3); }
+  .address-card-details > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .address-book .address-card-actions button { padding-inline: var(--space-2); }
+}
+
+@media (max-width: 1050px) {
+  .customer-account-layout { grid-template-columns: minmax(0, 1fr); }
+  .customer-account-layout > .customer-account-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .customer-profile-body { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .customer-profile-body .customer-profile-avatar { width: 84px; }
+  .customer-profile-body form { width: 100%; }
+  .customer-profile-art { width: min(45%, 140px); }
+  .customer-addresses .cr-grid { grid-template-columns: minmax(0, 1fr); }
+  .customer-addresses .cr-side img { max-height: 150px; object-fit: contain; }
+  .customer-account-layout > .customer-account-nav a {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-inline: var(--space-1);
+  }
+}

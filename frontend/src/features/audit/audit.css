@@ -1,0 +1,28 @@
+.audit-projection-note { padding: 18px; border-left: 4px solid #7c8557; background: #f3efd9; line-height: 1.7; }
+.audit-filters { display: grid; grid-template-columns: minmax(0,1.4fr) repeat(2,minmax(0,1fr)); align-items: end; gap: 20px; padding: 20px; border: 2px solid #d5c695; }
+.audit-filters label { display: grid; gap: 10px; font-weight: 700; min-width: 0; }
+.audit-filters input,.audit-filters select { min-width: 0; width: 100%; }
+.audit-filters .button { grid-column: 1/-1; justify-self: start; }
+.audit-results { margin-top: 28px; }
+.audit-results > p { line-height: 1.7; }
+.audit-table-wrap { overflow-x: auto; margin-top: 24px; }
+.audit-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.audit-table caption { text-align: left; font-weight: 700; padding: 12px 0; }
+.audit-table th,.audit-table td { border: 1px solid #d5c695; padding: 12px; text-align: left; vertical-align: top; }
+.audit-table th { background: #e5e9d5; }
+.audit-table td { overflow-wrap: anywhere; max-width: 190px; }
+.audit-mobile-events { display: none; }
+.audit-shell [tabindex="-1"]:focus { outline: 3px solid #53643e; outline-offset: 4px; }
+@media(max-width:900px) {
+ .audit-table-wrap { display: none; }
+ .audit-mobile-events { display: grid; list-style: none; padding: 0; gap: 20px; }
+ .audit-mobile-events > li { padding: 20px; border: 2px solid #d5c695; background: #fff7e3; }
+ .audit-mobile-events h3 { margin-top: 0; }
+ .audit-mobile-events dl { margin-bottom: 0; }
+ .audit-mobile-events dl > div { margin-top: 16px; }
+ .audit-mobile-events dt { font-weight: 700; }
+ .audit-mobile-events dd { margin: 6px 0 0; line-height: 1.6; }
+}
+@media(max-width:640px) { .audit-filters { grid-template-columns: minmax(0,1fr); padding: 16px; } }
+.admin-entry { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; }
+.admin-shell nav[aria-label="Điều hướng quản trị"] { display: flex; flex-wrap: wrap; gap: 12px; }

@@ -1,0 +1,1364 @@
+{
+  "version": 2,
+  "approval": "PENDING_OWNER_REVIEW",
+  "baseline": "08d86450232b25668187374b76d440eddcf9a05f",
+  "license_note": "Original AI-generated illustrations and hand-authored SVG created for this repository; original mockup crops are documentation-only, not runtime files.",
+  "files": [
+    {
+      "id": "A01-basket-cat",
+      "asset_id": "A01-basket-cat",
+      "path": "A01-basket-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1
+      ],
+      "object": "Mèo kem ngồi trong giỏ mây, khăn sage bên phải; tai hồng, mắt nhắm; silhouette thấp rộng",
+      "dimensions": [
+        418,
+        324
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo kem ngồi trong giỏ mây, khăn sage bên phải; tai hồng, mắt nhắm; silhouette thấp rộng. Reference target ratio 205:175. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "7e15cd3413f14a840cbeb8f965f81e38339170a4ed07d9f0f6676206abd82ee9",
+      "size_bytes": 89884,
+      "source_reference_page": 1
+    },
+    {
+      "id": "A01-basket-cat-source",
+      "asset_id": "A01-basket-cat",
+      "path": "source/A01-basket-cat.png",
+      "role": "source",
+      "reference_pages": [
+        1
+      ],
+      "object": "Mèo kem ngồi trong giỏ mây, khăn sage bên phải; tai hồng, mắt nhắm; silhouette thấp rộng",
+      "dimensions": [
+        1356,
+        1159
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo kem ngồi trong giỏ mây, khăn sage bên phải; tai hồng, mắt nhắm; silhouette thấp rộng. Reference target ratio 205:175. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "ad3dabe01f5ae86c58492531cba6d01b67928a18ca573919b25b9f5a521b4554",
+      "size_bytes": 1066315,
+      "source_reference_page": 1
+    },
+    {
+      "id": "A02-cat-ribbon",
+      "asset_id": "A02-cat-ribbon",
+      "path": "A02-cat-ribbon.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        2
+      ],
+      "object": "Mèo kem ló đầu giữa nơ coral kéo ngang, hai nhánh cúc hai phía bất đối xứng",
+      "dimensions": [
+        1208,
+        193
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo kem ló đầu giữa nơ coral kéo ngang, hai nhánh cúc hai phía bất đối xứng. Reference target ratio 600:99. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "d5dd2194468b927d7d7a40a3ecd731f17b6f12bb45528fa005f56b85033b67c3",
+      "size_bytes": 121856,
+      "source_reference_page": 2
+    },
+    {
+      "id": "A02-cat-ribbon-source",
+      "asset_id": "A02-cat-ribbon",
+      "path": "source/A02-cat-ribbon.png",
+      "role": "source",
+      "reference_pages": [
+        2
+      ],
+      "object": "Mèo kem ló đầu giữa nơ coral kéo ngang, hai nhánh cúc hai phía bất đối xứng",
+      "dimensions": [
+        2183,
+        720
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo kem ló đầu giữa nơ coral kéo ngang, hai nhánh cúc hai phía bất đối xứng. Reference target ratio 600:99. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "dbac0defa6411cbd8507ac1282aa1b609c1d28ac71687e66219d4863f39f211d",
+      "size_bytes": 498857,
+      "source_reference_page": 2
+    },
+    {
+      "id": "A03-window-book",
+      "asset_id": "A03-window-book",
+      "path": "A03-window-book.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        3
+      ],
+      "object": "Cửa sổ sau trái, rèm kem buộc nơ trái; sách xanh đóng nghiêng phía trước trái, sách mở phải và mèo ló sau; tách ở chân trước; cúc trắng và ivy",
+      "dimensions": [
+        1218,
+        1206
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "New transparent pixel art guided by login crop: sunny window, curtain/bow left, green book front left, open book right, cream cat peeking, cup front, lace/daisies. No letters/UI/background rectangle. Preserve full silhouette and palette.",
+      "sha256": "e8cdbc2b639824fbfa57980366344e9d67c01464d7509cc7f24edc3a3d8ccced",
+      "size_bytes": 1786764,
+      "source_reference_page": 3
+    },
+    {
+      "id": "A03-window-book-source",
+      "asset_id": "A03-window-book",
+      "path": "source/A03-window-book.png",
+      "role": "source",
+      "reference_pages": [
+        3
+      ],
+      "object": "Cửa sổ sau trái, rèm kem buộc nơ trái; sách xanh đóng nghiêng phía trước trái, sách mở phải và mèo ló sau; tách ở chân trước; cúc trắng và ivy",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "New transparent pixel art guided by login crop: sunny window, curtain/bow left, green book front left, open book right, cream cat peeking, cup front, lace/daisies. No letters/UI/background rectangle. Preserve full silhouette and palette.",
+      "sha256": "51c5b2073c98fa6bd8119dbb97f464fc0c2de7a68a8362964796f9df69083348",
+      "size_bytes": 2393537,
+      "source_reference_page": 3
+    },
+    {
+      "id": "A04-register-still-life",
+      "asset_id": "A04-register-still-life",
+      "path": "A04-register-still-life.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        4
+      ],
+      "object": "Sổ lò xo dựng nghiêng sau trái, bình hoa cao bên phải; mèo ngủ trên hai sách trước trái, tách giữa và bánh trước phải trên khăn ren",
+      "dimensions": [
+        1188,
+        1191
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. Upright cream spiral recipe notebook at back LEFT, tall pitcher filled with daisies at back RIGHT with coral bow; sleeping cream cat on sage cushion atop two books at front LEFT, latte cup front CENTER and strawberry cake on plate front RIGHT, all sitting on lace doily. NO disconnected pink flower/ivy at upper right corner. Exactly this cohesive still life and no outside corners. No writing on notebook: just small cup and cake drawings. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 590:593.",
+      "sha256": "13e276dbf4d37b6eca3c5453546c82f46136923169cf723ddf878f80e01723b3",
+      "size_bytes": 1337386,
+      "source_reference_page": 4
+    },
+    {
+      "id": "A04-register-still-life-source",
+      "asset_id": "A04-register-still-life",
+      "path": "source/A04-register-still-life.png",
+      "role": "source",
+      "reference_pages": [
+        4
+      ],
+      "object": "Sổ lò xo dựng nghiêng sau trái, bình hoa cao bên phải; mèo ngủ trên hai sách trước trái, tách giữa và bánh trước phải trên khăn ren",
+      "dimensions": [
+        1247,
+        1261
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. Upright cream spiral recipe notebook at back LEFT, tall pitcher filled with daisies at back RIGHT with coral bow; sleeping cream cat on sage cushion atop two books at front LEFT, latte cup front CENTER and strawberry cake on plate front RIGHT, all sitting on lace doily. NO disconnected pink flower/ivy at upper right corner. Exactly this cohesive still life and no outside corners. No writing on notebook: just small cup and cake drawings. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 590:593.",
+      "sha256": "e0ded45dd19e0decf4c917df0a7a43d6292ae89f62e65bcf8eb8ea6d202406cd",
+      "size_bytes": 1897484,
+      "source_reference_page": 4
+    },
+    {
+      "id": "A05-cat-notebook",
+      "asset_id": "A05-cat-notebook",
+      "path": "A05-cat-notebook.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        5
+      ],
+      "object": "Mèo ló sau sổ mở đứng, đuôi cong trái; hoa hai bên, nơ nhỏ chân sổ; không chữ",
+      "dimensions": [
+        560,
+        364
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo ló sau sổ mở đứng, đuôi cong trái; hoa hai bên, nơ nhỏ chân sổ; không chữ. Reference target ratio 282:178. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "18b57aa25da6ac9aef9ff16ea998ab40c5826dea5f669ac38d1d84bb05f79b20",
+      "size_bytes": 158968,
+      "source_reference_page": 5
+    },
+    {
+      "id": "A05-cat-notebook-source",
+      "asset_id": "A05-cat-notebook",
+      "path": "source/A05-cat-notebook.png",
+      "role": "source",
+      "reference_pages": [
+        5
+      ],
+      "object": "Mèo ló sau sổ mở đứng, đuôi cong trái; hoa hai bên, nơ nhỏ chân sổ; không chữ",
+      "dimensions": [
+        1578,
+        996
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo ló sau sổ mở đứng, đuôi cong trái; hoa hai bên, nơ nhỏ chân sổ; không chữ. Reference target ratio 282:178. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "ed66291d4fba0dfe0eb8de88341675ce9084a54b31ad3c69470e7a00305091cf",
+      "size_bytes": 1183249,
+      "source_reference_page": 5
+    },
+    {
+      "id": "A06-request-cat",
+      "asset_id": "A06-request-cat",
+      "path": "A06-request-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        6
+      ],
+      "object": "Mèo kem ngồi hướng trước, đuôi cong phải, nơ coral cổ; tách rời dấu check vì check phải là trạng thái HTML",
+      "dimensions": [
+        269,
+        288
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY a small cream cat seated upright, coral bow at neck, one paw raised near its cheek and tail curled to the RIGHT. Small happy CLOSED mouth. NO flowers, NO leaves, NO stalks, NO check mark, NO props at all. Full isolated cat and bow only. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 134:140.",
+      "sha256": "1dcb6e5d987d641d0e676f68f6c2926b685e01084c7da97914828e614a2c65bb",
+      "size_bytes": 55446,
+      "source_reference_page": 6
+    },
+    {
+      "id": "A06-request-cat-source",
+      "asset_id": "A06-request-cat",
+      "path": "source/A06-request-cat.png",
+      "role": "source",
+      "reference_pages": [
+        6
+      ],
+      "object": "Mèo kem ngồi hướng trước, đuôi cong phải, nơ coral cổ; tách rời dấu check vì check phải là trạng thái HTML",
+      "dimensions": [
+        1227,
+        1281
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY a small cream cat seated upright, coral bow at neck, one paw raised near its cheek and tail curled to the RIGHT. Small happy CLOSED mouth. NO flowers, NO leaves, NO stalks, NO check mark, NO props at all. Full isolated cat and bow only. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 134:140.",
+      "sha256": "10e3b7d9154f13a5eaa7bf45a10cc9e982591df1254e2970bc1b280434b34f8d",
+      "size_bytes": 915333,
+      "source_reference_page": 6
+    },
+    {
+      "id": "A07-sidebar-cat",
+      "asset_id": "A07-sidebar-cat",
+      "path": "A07-sidebar-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        7
+      ],
+      "object": "Mèo ngủ đệm xanh thấp bên trái, hai sách nằm bên phải đỡ chậu hoa hồng; cúc trắng ở chân",
+      "dimensions": [
+        612,
+        406
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo ngủ đệm xanh thấp bên trái, hai sách nằm bên phải đỡ chậu hoa hồng; cúc trắng ở chân. Reference target ratio 302:202. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "34f1018d2e1e4ebc90054f98906af5e37949d85baa1a63d73d538c5d636da345",
+      "size_bytes": 223724,
+      "source_reference_page": 7
+    },
+    {
+      "id": "A07-sidebar-cat-source",
+      "asset_id": "A07-sidebar-cat",
+      "path": "source/A07-sidebar-cat.png",
+      "role": "source",
+      "reference_pages": [
+        7
+      ],
+      "object": "Mèo ngủ đệm xanh thấp bên trái, hai sách nằm bên phải đỡ chậu hoa hồng; cúc trắng ở chân",
+      "dimensions": [
+        1535,
+        1025
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW independent transparent pixel-art decorative web asset, very closely using attached reference crop for silhouette, pose, object count, orientation, proportions and muted colors. Subject: Mèo ngủ đệm xanh thấp bên trái, hai sách nằm bên phải đỡ chậu hoa hồng; cúc trắng ở chân. Reference target ratio 302:202. Cream cat, pink inner ears, small closed happy eyes except the notebook peeking cat has round eyes, brown pixel outline, warm ivory shading; cozy cream/sage/olive/coral palette. Crisp detailed stepped pixel clusters like reference, no smooth vector, no blur. Entire cat and props fully visible, small safe transparent margin. No screenshot background, UI, text, writing, letters, zzz, motion marks, green status check, border, watermark or shadows on a rectangular surface. Flowers and objects in the reference retained; all extraneous UI removed. True transparent alpha background, not a painted checkerboard. Single independent illustration, no atlas.",
+      "sha256": "f00f85d238583a02e15ea516ee881490280258857027231841616c718f76def3",
+      "size_bytes": 1466933,
+      "source_reference_page": 7
+    },
+    {
+      "id": "A08-timeline-cat",
+      "asset_id": "A08-timeline-cat",
+      "path": "A08-timeline-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        8
+      ],
+      "object": "Mèo ngồi nơ cổ coral, đuôi trái; cúc trắng chân phải; silhouette độc lập không nền timeline",
+      "dimensions": [
+        332,
+        239
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Mèo ngồi nơ cổ coral, đuôi trái; cúc trắng chân phải; silhouette độc lập không nền timeline. Target ratio 162:121. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "2d5aeac8a57703671059ec2afcf4aa8b79098dff48cf3f271edd45aedebc5515",
+      "size_bytes": 53604,
+      "source_reference_page": 8
+    },
+    {
+      "id": "A08-timeline-cat-source",
+      "asset_id": "A08-timeline-cat",
+      "path": "source/A08-timeline-cat.png",
+      "role": "source",
+      "reference_pages": [
+        8
+      ],
+      "object": "Mèo ngồi nơ cổ coral, đuôi trái; cúc trắng chân phải; silhouette độc lập không nền timeline",
+      "dimensions": [
+        1451,
+        1084
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Mèo ngồi nơ cổ coral, đuôi trái; cúc trắng chân phải; silhouette độc lập không nền timeline. Target ratio 162:121. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "6c2c75813e69125e1dd3093bddb57b8f7a517bae78c2edb434cc87150a4b545c",
+      "size_bytes": 810409,
+      "source_reference_page": 8
+    },
+    {
+      "id": "A08-order-notepad",
+      "asset_id": "A08-order-notepad",
+      "path": "A08-order-notepad.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        8
+      ],
+      "object": "Sổ ghi chú treo nghiêng phải, dây xoắn trên, icon tách không chữ; hoa ở góc dưới trái",
+      "dimensions": [
+        375,
+        286
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY a small cream notepad angled clockwise with brown backing, coral top strip, two simple binder rings and one large paperclip, small brown CUP DRAWING in its center, white daisy sprig at lower LEFT. NO CAT, NO ANIMAL anywhere, no cat sticker or head. No UI parchment border behind. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 223:139.",
+      "sha256": "56c05e58b91e19d567d0f6d8a3ab31349f35dc31ff2e937fca8f68075ab35ba8",
+      "size_bytes": 69806,
+      "source_reference_page": 8
+    },
+    {
+      "id": "A08-order-notepad-source",
+      "asset_id": "A08-order-notepad",
+      "path": "source/A08-order-notepad.png",
+      "role": "source",
+      "reference_pages": [
+        8
+      ],
+      "object": "Sổ ghi chú treo nghiêng phải, dây xoắn trên, icon tách không chữ; hoa ở góc dưới trái",
+      "dimensions": [
+        1589,
+        990
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY a small cream notepad angled clockwise with brown backing, coral top strip, two simple binder rings and one large paperclip, small brown CUP DRAWING in its center, white daisy sprig at lower LEFT. NO CAT, NO ANIMAL anywhere, no cat sticker or head. No UI parchment border behind. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 223:139.",
+      "sha256": "a1992de53050196dbabdb5a7decd6feee7ffd77c26248e2d5c1d0b0a72201888",
+      "size_bytes": 743878,
+      "source_reference_page": 8
+    },
+    {
+      "id": "A09-stretch-cat",
+      "asset_id": "A09-stretch-cat",
+      "path": "A09-stretch-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        9
+      ],
+      "object": "Mèo kem vươn mình sang phải, đuôi cao cong trái, hoa thấp hai bên",
+      "dimensions": [
+        544,
+        345
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Mèo kem vươn mình sang phải, đuôi cao cong trái, hoa thấp hai bên. Target ratio 268:174. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "c07f3125d14a72108228a6d03968834095a9c78e2ac0ff398ebfc7b17246f035",
+      "size_bytes": 100358,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A09-stretch-cat-source",
+      "asset_id": "A09-stretch-cat",
+      "path": "source/A09-stretch-cat.png",
+      "role": "source",
+      "reference_pages": [
+        9
+      ],
+      "object": "Mèo kem vươn mình sang phải, đuôi cao cong trái, hoa thấp hai bên",
+      "dimensions": [
+        1556,
+        1011
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Mèo kem vươn mình sang phải, đuôi cao cong trái, hoa thấp hai bên. Target ratio 268:174. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "9d28d56d31880e92539a8d15aa3a776a1b368ab08899d0ce8c2d1847cdaef087",
+      "size_bytes": 880976,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A09-avatar-cat",
+      "asset_id": "A09-avatar-cat",
+      "path": "A09-avatar-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        9
+      ],
+      "object": "Chân dung mèo kem mắt nhắm trên medallion tròn olive có cúc, nơ coral phía dưới",
+      "dimensions": [
+        408,
+        486
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Chân dung mèo kem mắt nhắm trên medallion tròn olive có cúc, nơ coral phía dưới. Target ratio 200:243. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "8684822aaababcff20f8677c30360ff0a123151b6c8e21fc1e54ff203b121bc1",
+      "size_bytes": 145242,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A09-avatar-cat-source",
+      "asset_id": "A09-avatar-cat",
+      "path": "source/A09-avatar-cat.png",
+      "role": "source",
+      "reference_pages": [
+        9
+      ],
+      "object": "Chân dung mèo kem mắt nhắm trên medallion tròn olive có cúc, nơ coral phía dưới",
+      "dimensions": [
+        1138,
+        1382
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create NEW standalone transparent pixel artwork closely guided by this reference. Exact subject and composition: Chân dung mèo kem mắt nhắm trên medallion tròn olive có cúc, nơ coral phía dưới. Target ratio 200:243. Preserve pose, orientation, scale of props and cream/sage/olive/coral palette, detailed crisp pixel clusters and dark brown pixel contour. Same cream cat with pink ears and closed happy eyes as reference, no different breed. Remove any screenshot UI, inputs, labels, text, paper background or border outside the named illustration. NO words, letters, watermarks, logos or fake text. Leave notebook surfaces blank except leaf/flower/cup drawing already in reference. Entire complete objects inside canvas, small safe margin, true transparent RGBA background. No rectangular background, no painted checkerboard, no blur, no vector smoothing. Do not invent extra props. One single illustration, not atlas.",
+      "sha256": "7de4a20c35f31286fd27744e565f71d2b25d22876fa8284375e243015b4e7167",
+      "size_bytes": 1114684,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A09-account-still-life",
+      "asset_id": "A09-account-still-life",
+      "path": "A09-account-still-life.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        9
+      ],
+      "object": "Hai sách xếp sau trái; bình cúc cao sau phải; sổ mở thấp trước trái và tách trước phải trên ren",
+      "dimensions": [
+        812,
+        744
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY two books stacked back LEFT (green upper, red lower), tall cream pitcher of daisies back RIGHT with coral bow, small spiral notebook foreground LEFT with tiny flower drawing and coral bookmark, latte cup and saucer foreground RIGHT on cream lace. NO CAT, NO ANIMAL anywhere. Keep notebook and cup separated as reference. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 422:368.",
+      "sha256": "72a0b40a3c45a7bba8d037d596f86a58dae028f28983c6de13ddb8022b296ae7",
+      "size_bytes": 449394,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A09-account-still-life-source",
+      "asset_id": "A09-account-still-life",
+      "path": "source/A09-account-still-life.png",
+      "role": "source",
+      "reference_pages": [
+        9
+      ],
+      "object": "Hai sách xếp sau trái; bình cúc cao sau phải; sổ mở thấp trước trái và tách trước phải trên ren",
+      "dimensions": [
+        1343,
+        1171
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint a NEW transparent pixel-art asset using attached source reference as strict composition guidance. ONLY two books stacked back LEFT (green upper, red lower), tall cream pitcher of daisies back RIGHT with coral bow, small spiral notebook foreground LEFT with tiny flower drawing and coral bookmark, latte cup and saucer foreground RIGHT on cream lace. NO CAT, NO ANIMAL anywhere. Keep notebook and cup separated as reference. Preserve reference arrangement, relative object sizes, cream/olive/sage/coral palette and crisp brown stepped pixel outlines, fine pixel detail. Do not add any object beyond the precise list. Complete silhouettes, safe 3% transparent margin, no cut off flowers/ears/props. No words, labels, UI, fake writing or screenshot background. TRUE RGBA transparent outside illustrated objects. No smooth vector, no blur, no painted checkerboard. Aspect ratio 422:368.",
+      "sha256": "d8f84bdf800ffdbf53be5f312536580f289f2871a3b7ea07d8076c63a57a8f2d",
+      "size_bytes": 1314653,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A10-window-seating",
+      "asset_id": "A10-window-seating",
+      "path": "A10-window-seating.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang lớn: cửa sổ lưới trái, mái sọc kem/sage; bàn tròn giữa ba ghế gỗ, đệm ô xanh; mèo đen ngủ ghế phải; kệ sách phải; hai đèn vàng",
+      "dimensions": [
+        1574,
+        813
+      ],
+      "transparency": false,
+      "format": "webp",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang lớn: cửa sổ lưới trái, mái sọc kem/sage; bàn tròn giữa ba ghế gỗ, đệm ô xanh; mèo đen ngủ ghế phải; kệ sách phải; hai đèn vàng. Target composition aspect ratio 787:407. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "affc1e6b305c74da7a0a8c9c4fcd0bf6b28fc831829142cf702cc701cde46ea1",
+      "size_bytes": 1505904,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-window-seating-source",
+      "asset_id": "A10-window-seating",
+      "path": "source/A10-window-seating.png",
+      "role": "source",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang lớn: cửa sổ lưới trái, mái sọc kem/sage; bàn tròn giữa ba ghế gỗ, đệm ô xanh; mèo đen ngủ ghế phải; kệ sách phải; hai đèn vàng",
+      "dimensions": [
+        1744,
+        901
+      ],
+      "transparency": false,
+      "format": "png",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang lớn: cửa sổ lưới trái, mái sọc kem/sage; bàn tròn giữa ba ghế gỗ, đệm ô xanh; mèo đen ngủ ghế phải; kệ sách phải; hai đèn vàng. Target composition aspect ratio 787:407. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "74b14b92fde832e62cbe41c94f31c9a22d3b2d3101ccbad536bf9c30adaac92e",
+      "size_bytes": 2108491,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-reading-nook",
+      "asset_id": "A10-reading-nook",
+      "path": "A10-reading-nook.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang nhỏ: cửa sổ hoa anh đào sau, bình cúc trái, chồng sách trái, sách mở giữa, tách phải, rèm ren bên phải",
+      "dimensions": [
+        841,
+        324
+      ],
+      "transparency": false,
+      "format": "webp",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang nhỏ: cửa sổ hoa anh đào sau, bình cúc trái, chồng sách trái, sách mở giữa, tách phải, rèm ren bên phải. Target composition aspect ratio 421:162. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "2ce179cd6db4efe925b62b0fba6643d27a6bf3bcae4719dde6df6c87edcc05d1",
+      "size_bytes": 375234,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-reading-nook-source",
+      "asset_id": "A10-reading-nook",
+      "path": "source/A10-reading-nook.png",
+      "role": "source",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang nhỏ: cửa sổ hoa anh đào sau, bình cúc trái, chồng sách trái, sách mở giữa, tách phải, rèm ren bên phải",
+      "dimensions": [
+        2020,
+        778
+      ],
+      "transparency": false,
+      "format": "png",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang nhỏ: cửa sổ hoa anh đào sau, bình cúc trái, chồng sách trái, sách mở giữa, tách phải, rèm ren bên phải. Target composition aspect ratio 421:162. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "dfbac9d31890b0b6cdc402c4f70fbe30ff0105d358f377f60b200b31ecc39db9",
+      "size_bytes": 1917939,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-cafe-counter",
+      "asset_id": "A10-cafe-counter",
+      "path": "A10-cafe-counter.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang nhỏ: tủ bánh kính thấp trái, kệ cốc/bình sau; ivy mái, một đèn trần giữa, bình cúc phải và bảng đen không chữ",
+      "dimensions": [
+        842,
+        406
+      ],
+      "transparency": false,
+      "format": "webp",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang nhỏ: tủ bánh kính thấp trái, kệ cốc/bình sau; ivy mái, một đèn trần giữa, bình cúc phải và bảng đen không chữ. Target composition aspect ratio 421:203. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "d8f8ff637aefc4483efa1d498a07fdf04612289bab739f5ebd43bc04b3db3f51",
+      "size_bytes": 409894,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-cafe-counter-source",
+      "asset_id": "A10-cafe-counter",
+      "path": "source/A10-cafe-counter.png",
+      "role": "source",
+      "reference_pages": [
+        10
+      ],
+      "object": "Cảnh ngang nhỏ: tủ bánh kính thấp trái, kệ cốc/bình sau; ivy mái, một đèn trần giữa, bình cúc phải và bảng đen không chữ",
+      "dimensions": [
+        1806,
+        871
+      ],
+      "transparency": false,
+      "format": "png",
+      "source_prompt_or_approach": "Paint a NEW independent pixel-art web illustration guided very closely by the attached reference crop. Match object count, orientation, arrangement, negative space, palette and framing; this is NOT a generic cafe scene. Specific target: Cảnh ngang nhỏ: tủ bánh kính thấp trái, kệ cốc/bình sau; ivy mái, một đèn trần giữa, bình cúc phải và bảng đen không chữ. Target composition aspect ratio 421:203. Carefully imitate the crisp detailed small square pixel clusters, muted sage/olive, creamy parchment, warm brown and coral accents, warm sunlight of this reference. No smooth vector or blur. Remove every word, logo, UI label and watermark including the small bottom-right label. No letters or fake writing lines on books. Opaque rectangular scene fills the entire canvas; preserve the requested wide aspect ratio and all key objects. No decorative outside frame or margins. Only interior scene. Single image, not atlas.",
+      "sha256": "3bd9f1ff33e5069dfb6c57f0a51412d02cef6f4e02138ecbc8033327b8763ca4",
+      "size_bytes": 1804095,
+      "source_reference_page": 10
+    },
+    {
+      "id": "S01-ivy-left",
+      "asset_id": "S01-ivy-left",
+      "path": "S01-ivy-left.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Dây ivy bên trái: lá xanh đậm, cúc trắng, nơ treo coral gần trên giữa; đuôi dây dài lệch trái",
+      "dimensions": [
+        617,
+        670
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Dây ivy bên trái: lá xanh đậm, cúc trắng, nơ treo coral gần trên giữa; đuôi dây dài lệch trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. Retain the suspended thin coral ribbon with small bow in its reference position. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 305:331.",
+      "sha256": "501a899a27fbae8ee44a24cb9b93673597d619609c1b91d804e60852c9b9bbe4",
+      "size_bytes": 153240,
+      "source_reference_page": 5
+    },
+    {
+      "id": "S01-ivy-left-source",
+      "asset_id": "S01-ivy-left",
+      "path": "source/S01-ivy-left.png",
+      "role": "source",
+      "reference_pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Dây ivy bên trái: lá xanh đậm, cúc trắng, nơ treo coral gần trên giữa; đuôi dây dài lệch trái",
+      "dimensions": [
+        1204,
+        1306
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Dây ivy bên trái: lá xanh đậm, cúc trắng, nơ treo coral gần trên giữa; đuôi dây dài lệch trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. Retain the suspended thin coral ribbon with small bow in its reference position. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 305:331.",
+      "sha256": "ebe526ada34f45328ca6d31cc8fb818194293728b766eed91454e75d0c4ff466",
+      "size_bytes": 618122,
+      "source_reference_page": 5
+    },
+    {
+      "id": "S02-ivy-right",
+      "asset_id": "S02-ivy-right",
+      "path": "S02-ivy-right.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Dây ivy bên phải riêng: cụm lá/cúc dày ở góc, nơ coral treo lệch trái của cụm, đuôi dây sát mép phải",
+      "dimensions": [
+        521,
+        670
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Dây ivy bên phải riêng: cụm lá/cúc dày ở góc, nơ coral treo lệch trái của cụm, đuôi dây sát mép phải. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. Retain the suspended thin coral ribbon with small bow in its reference position. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 272:331.",
+      "sha256": "8f6ebc94366a6003eb5f8797d0dd93d08edebdb65f241d203c10fa13565cd061",
+      "size_bytes": 136612,
+      "source_reference_page": 5
+    },
+    {
+      "id": "S02-ivy-right-source",
+      "asset_id": "S02-ivy-right",
+      "path": "source/S02-ivy-right.png",
+      "role": "source",
+      "reference_pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Dây ivy bên phải riêng: cụm lá/cúc dày ở góc, nơ coral treo lệch trái của cụm, đuôi dây sát mép phải",
+      "dimensions": [
+        1136,
+        1384
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Dây ivy bên phải riêng: cụm lá/cúc dày ở góc, nơ coral treo lệch trái của cụm, đuôi dây sát mép phải. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. Retain the suspended thin coral ribbon with small bow in its reference position. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 272:331.",
+      "sha256": "2975643c9880c88c1e4f8787689d0fe710446d5acf3911f82f2ffa6bbba5353b",
+      "size_bytes": 613439,
+      "source_reference_page": 5
+    },
+    {
+      "id": "S03-floral-left",
+      "asset_id": "S03-floral-left",
+      "path": "S03-floral-left.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        2,
+        3,
+        4
+      ],
+      "object": "Góc cúc trắng và hoa hồng phấn phía trên trái, cành ngang sang phải và rủ xuống trái",
+      "dimensions": [
+        594,
+        506
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Góc cúc trắng và hoa hồng phấn phía trên trái, cành ngang sang phải và rủ xuống trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. There is NO bow on this floral corner. Do not include the separate inner panel flower or curtain. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 305:249.",
+      "sha256": "183f9092a2394f1f44cbe083cbff82d8c271aab710f17d7e3e36b2bbcf2a580b",
+      "size_bytes": 99042,
+      "source_reference_page": 3
+    },
+    {
+      "id": "S03-floral-left-source",
+      "asset_id": "S03-floral-left",
+      "path": "source/S03-floral-left.png",
+      "role": "source",
+      "reference_pages": [
+        2,
+        3,
+        4
+      ],
+      "object": "Góc cúc trắng và hoa hồng phấn phía trên trái, cành ngang sang phải và rủ xuống trái",
+      "dimensions": [
+        1388,
+        1133
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Góc cúc trắng và hoa hồng phấn phía trên trái, cành ngang sang phải và rủ xuống trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. There is NO bow on this floral corner. Do not include the separate inner panel flower or curtain. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 305:249.",
+      "sha256": "da6d22ee2a9f5487eba5543b58c2f6c886c62108caf142c65fba5279b0299567",
+      "size_bytes": 539813,
+      "source_reference_page": 3
+    },
+    {
+      "id": "S04-floral-right",
+      "asset_id": "S04-floral-right",
+      "path": "S04-floral-right.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        2,
+        3,
+        4
+      ],
+      "object": "Góc hoa phía trên phải, cành ngang sang trái, cúc trắng/hồng và dây rủ phải dài; không mirror trái",
+      "dimensions": [
+        583,
+        572
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Góc hoa phía trên phải, cành ngang sang trái, cúc trắng/hồng và dây rủ phải dài; không mirror trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. There is NO bow on this floral corner. Do not include the separate inner panel flower or curtain. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 294:282.",
+      "sha256": "df6e3a9e636c1c0e3b1e739a6f60ea628ad76a77b3b8ba3f2a505e205821f96b",
+      "size_bytes": 79746,
+      "source_reference_page": 3
+    },
+    {
+      "id": "S04-floral-right-source",
+      "asset_id": "S04-floral-right",
+      "path": "source/S04-floral-right.png",
+      "role": "source",
+      "reference_pages": [
+        2,
+        3,
+        4
+      ],
+      "object": "Góc hoa phía trên phải, cành ngang sang trái, cúc trắng/hồng và dây rủ phải dài; không mirror trái",
+      "dimensions": [
+        1280,
+        1229
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Repaint ONLY the hanging botanical corner as a new independent transparent pixel art asset closely matching the attached crop. Specific shape: Góc hoa phía trên phải, cành ngang sang trái, cúc trắng/hồng và dây rủ phải dài; không mirror trái. Preserve the exact asymmetry, leaf shapes, branch lengths, floral distribution and muted olive/sage/coral/ivory palette. Crisp small stepped pixel details with dark olive outlines, like reference, not smooth vector. REMOVE ALL screenshot UI, rectangular borders, input panels, lettering, curtains, window, background. Only the outer top corner plant and its hanging elements. There is NO bow on this floral corner. Do not include the separate inner panel flower or curtain. Entire branch with small safe alpha margin on all sides, no clipped leaves. True transparent RGBA, no checkerboard, no opaque background. No mirroring other corners, no invented props or animals. Target aspect 294:282.",
+      "sha256": "793b2a70dbfe5b138f4b82740b25857ad36ea92f645b7bf1bbb2be4977de7ca3",
+      "size_bytes": 405493,
+      "source_reference_page": 3
+    },
+    {
+      "id": "S05-footer-cat-books",
+      "asset_id": "S05-footer-cat-books",
+      "path": "S05-footer-cat-books.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Cụm footer ngang: sách dựng trái, mèo ngủ trên đệm giữa, bình cúc bên phải, ren thấp; không chữ z",
+      "dimensions": [
+        863,
+        354
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Cụm footer ngang: sách dựng trái, mèo ngủ trên đệm giữa, bình cúc bên phải, ren thấp; không chữ z. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Keep the sleeping cream cat centered on green cushion, standing books LEFT, flower pot RIGHT, lace beneath; no writing on spines. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 445:173.",
+      "sha256": "32926c47f588046b0cb98d5b7779da805e285a899951f746b7129e4a51ff52be",
+      "size_bytes": 235822,
+      "source_reference_page": 8
+    },
+    {
+      "id": "S05-footer-cat-books-source",
+      "asset_id": "S05-footer-cat-books",
+      "path": "source/S05-footer-cat-books.png",
+      "role": "source",
+      "reference_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "object": "Cụm footer ngang: sách dựng trái, mèo ngủ trên đệm giữa, bình cúc bên phải, ren thấp; không chữ z",
+      "dimensions": [
+        2011,
+        782
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Cụm footer ngang: sách dựng trái, mèo ngủ trên đệm giữa, bình cúc bên phải, ren thấp; không chữ z. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Keep the sleeping cream cat centered on green cushion, standing books LEFT, flower pot RIGHT, lace beneath; no writing on spines. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 445:173.",
+      "sha256": "88ca02dd6465d153744a90151ba023152f9f21c54287b58cfc76572232078897",
+      "size_bytes": 1295049,
+      "source_reference_page": 8
+    },
+    {
+      "id": "S06-coral-bow",
+      "asset_id": "S06-coral-bow",
+      "path": "S06-coral-bow.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "object": "Nơ coral ngang, hai vòng bầu, hai đuôi buông bất đối xứng, nét pixel nâu",
+      "dimensions": [
+        488,
+        185
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Nơ coral ngang, hai vòng bầu, hai đuôi buông bất đối xứng, nét pixel nâu. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 240:95.",
+      "sha256": "d7a271d917141c97eec5a52e43e6030c147187be45570f683615eb23452c3f86",
+      "size_bytes": 43950,
+      "source_reference_page": 4
+    },
+    {
+      "id": "S06-coral-bow-source",
+      "asset_id": "S06-coral-bow",
+      "path": "source/S06-coral-bow.png",
+      "role": "source",
+      "reference_pages": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "object": "Nơ coral ngang, hai vòng bầu, hai đuôi buông bất đối xứng, nét pixel nâu",
+      "dimensions": [
+        1994,
+        789
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Nơ coral ngang, hai vòng bầu, hai đuôi buông bất đối xứng, nét pixel nâu. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 240:95.",
+      "sha256": "238ece3bfbfb50b541e9aca8940e96a6af103102806167e5b0695267a0db6f6d",
+      "size_bytes": 701126,
+      "source_reference_page": 4
+    },
+    {
+      "id": "S07-flower-sprig",
+      "asset_id": "S07-flower-sprig",
+      "path": "S07-flower-sprig.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "object": "Nhánh cúc trắng góc dưới trái, hoa vàng giữa, lá olive hướng chéo",
+      "dimensions": [
+        223,
+        190
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Nhánh cúc trắng góc dưới trái, hoa vàng giữa, lá olive hướng chéo. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 110:91.",
+      "sha256": "7904015971ea1206e24cf69b5e5dc67c19f00a9938ed02ec9a0ab9249295bb03",
+      "size_bytes": 19448,
+      "source_reference_page": 1
+    },
+    {
+      "id": "S07-flower-sprig-source",
+      "asset_id": "S07-flower-sprig",
+      "path": "source/S07-flower-sprig.png",
+      "role": "source",
+      "reference_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "object": "Nhánh cúc trắng góc dưới trái, hoa vàng giữa, lá olive hướng chéo",
+      "dimensions": [
+        1379,
+        1141
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Nhánh cúc trắng góc dưới trái, hoa vàng giữa, lá olive hướng chéo. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 110:91.",
+      "sha256": "807c75d263b6bade7b701ae769a9be949440850b5f1a78b663cf05f7743e3106",
+      "size_bytes": 574109,
+      "source_reference_page": 1
+    },
+    {
+      "id": "S08-flower-divider",
+      "asset_id": "S08-flower-divider",
+      "path": "S08-flower-divider.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        5,
+        9
+      ],
+      "object": "Dải hoa ngang, nơ coral giữa, cúc trắng hai phía và lá olive; không chữ",
+      "dimensions": [
+        996,
+        135
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Dải hoa ngang, nơ coral giữa, cúc trắng hai phía và lá olive; không chữ. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 494:81.",
+      "sha256": "779a3e5e3fb5d02eac899240daaf9438a8a7cfc0b079e8d92464c2e0742a0949",
+      "size_bytes": 62652,
+      "source_reference_page": 9
+    },
+    {
+      "id": "S08-flower-divider-source",
+      "asset_id": "S08-flower-divider",
+      "path": "source/S08-flower-divider.png",
+      "role": "source",
+      "reference_pages": [
+        5,
+        9
+      ],
+      "object": "Dải hoa ngang, nơ coral giữa, cúc trắng hai phía và lá olive; không chữ",
+      "dimensions": [
+        2193,
+        717
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "New standalone transparent pixel illustration, closely guided by the attached reference crop. Render only this object group: Dải hoa ngang, nơ coral giữa, cúc trắng hai phía và lá olive; không chữ. Preserve specific number and position of objects, exact orientation and wide/compact silhouette. Match reference crisp stepped pixel edges, cream/sage/olive/coral muted colors, small clustered detail. Remove ALL screenshot text, frame/border lines, green/footer/cream rectangular background; do NOT invent extra objects or animals. Only the named botanical/ribbon ornament, absolutely no animals. Keep every tip within canvas, small safe transparent margin. True transparent RGBA, no opaque background/checkerboard, no blur or smooth vector. Aspect 494:81.",
+      "sha256": "be5ad5110a6a7693fdc58656408a46bc6024d5688bba1c417df4ea3f8b2af229",
+      "size_bytes": 380497,
+      "source_reference_page": 9
+    },
+    {
+      "id": "A02-summary-cat",
+      "asset_id": "A02-summary-cat",
+      "path": "A02-summary-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        2
+      ],
+      "object": "Mèo kem ngủ trên đệm thấp ở giữa; nhánh cúc trắng vàng hai phía, không sách/chậu",
+      "dimensions": [
+        796,
+        177
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Mèo kem ngủ trên đệm thấp ở giữa; nhánh cúc trắng vàng hai phía, không sách/chậu. Preserve precise pose and floral spacing. Very wide thin composition 394:96. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon at all. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "6235aefce657589583d24fbdb9e276a95fb54777b2f0fbedeab250a34b35f1c8",
+      "size_bytes": 85616,
+      "source_reference_page": 2
+    },
+    {
+      "id": "A02-summary-cat-source",
+      "asset_id": "A02-summary-cat",
+      "path": "source/A02-summary-cat.png",
+      "role": "source",
+      "reference_pages": [
+        2
+      ],
+      "object": "Mèo kem ngủ trên đệm thấp ở giữa; nhánh cúc trắng vàng hai phía, không sách/chậu",
+      "dimensions": [
+        2200,
+        715
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Mèo kem ngủ trên đệm thấp ở giữa; nhánh cúc trắng vàng hai phía, không sách/chậu. Preserve precise pose and floral spacing. Very wide thin composition 394:96. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon at all. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "342bf8fd1502e79e6cd15b42f9bd01cde82c4efecb3db5469c8d58aa7551b95d",
+      "size_bytes": 654977,
+      "source_reference_page": 2
+    },
+    {
+      "id": "A07-title-cat",
+      "asset_id": "A07-title-cat",
+      "path": "A07-title-cat.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        7
+      ],
+      "object": "Dải tiêu đề mảnh: mèo kem ló đầu và hai chân giữa, nơ coral nhỏ dưới cằm; hai cành cúc mảnh hai bên, không dải ribbon rộng",
+      "dimensions": [
+        892,
+        142
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Dải tiêu đề mảnh: mèo kem ló đầu và hai chân giữa, nơ coral nhỏ dưới cằm; hai cành cúc mảnh hai bên, không dải ribbon rộng. Preserve precise pose and floral spacing. Very wide thin composition 442:71. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon except tiny neck bow. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "305922be616f0b1d4a1e3b54030c020fa1701d89b4b7a26d109b21d125f75773",
+      "size_bytes": 79260,
+      "source_reference_page": 7
+    },
+    {
+      "id": "A07-title-cat-source",
+      "asset_id": "A07-title-cat",
+      "path": "source/A07-title-cat.png",
+      "role": "source",
+      "reference_pages": [
+        7
+      ],
+      "object": "Dải tiêu đề mảnh: mèo kem ló đầu và hai chân giữa, nơ coral nhỏ dưới cằm; hai cành cúc mảnh hai bên, không dải ribbon rộng",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Dải tiêu đề mảnh: mèo kem ló đầu và hai chân giữa, nơ coral nhỏ dưới cằm; hai cành cúc mảnh hai bên, không dải ribbon rộng. Preserve precise pose and floral spacing. Very wide thin composition 442:71. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon except tiny neck bow. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "337667844fd76dcfb9e7d7dee331f2d6c4c17ff1a9788229c667673564127b0c",
+      "size_bytes": 304325,
+      "source_reference_page": 7
+    },
+    {
+      "id": "A10-title-divider",
+      "asset_id": "A10-title-divider",
+      "path": "A10-title-divider.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Mèo kem nằm ngủ ngang ở giữa, không nơ; hai cành cúc thấp mảnh vươn ngang hai phía",
+      "dimensions": [
+        924,
+        128
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Mèo kem nằm ngủ ngang ở giữa, không nơ; hai cành cúc thấp mảnh vươn ngang hai phía. Preserve precise pose and floral spacing. Very wide thin composition 458:60. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon at all. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "230233025feeeb50b067db6098984ab99e8d287c2cfb1435e12d76321be063d7",
+      "size_bytes": 57260,
+      "source_reference_page": 10
+    },
+    {
+      "id": "A10-title-divider-source",
+      "asset_id": "A10-title-divider",
+      "path": "source/A10-title-divider.png",
+      "role": "source",
+      "reference_pages": [
+        10
+      ],
+      "object": "Mèo kem nằm ngủ ngang ở giữa, không nơ; hai cành cúc thấp mảnh vươn ngang hai phía",
+      "dimensions": [
+        2075,
+        758
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create a NEW independent transparent pixel-art ornament very closely matching the supplied crop. Mèo kem nằm ngủ ngang ở giữa, không nơ; hai cành cúc thấp mảnh vươn ngang hai phía. Preserve precise pose and floral spacing. Very wide thin composition 458:60. Remove green/cream screenshot background, straight border lines, diamonds, labels and text. ONLY cat and floral branches; no extra books, pots, scenery or ribbon at all. Warm cream cat with pink ears, closed eyes and subtle peach shading; olive leaves, white daisies/yellow centers, crisp stepped pixel edges matching reference. Complete silhouette with transparent safe margin, no cut-off ears or leaf tips. No blur or smooth vector. TRUE RGBA transparency, not checkerboard.",
+      "sha256": "06703e6a14175a8c8fd9d0f934fafd7a0551a04d81cada419a68ce782fa8246b",
+      "size_bytes": 357499,
+      "source_reference_page": 10
+    },
+    {
+      "id": "S09-daisy-left",
+      "asset_id": "S09-daisy-left",
+      "path": "S09-daisy-left.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1
+      ],
+      "object": "Góc cúc trắng riêng trang01: cụm dày trên trái, cành olive ngang sang phải, dây lá mảnh rủ trái; không hoa hồng, không nơ",
+      "dimensions": [
+        458,
+        525
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create a newly painted standalone transparent pixel-art corner ornament using attached reference as strict guidance. Góc cúc trắng riêng trang01: cụm dày trên trái, cành olive ngang sang phải, dây lá mảnh rủ trái; không hoa hồng, không nơ. Only the outer corner botanical branch, with exactly the prominent white daisy groups and tiny white blossoms like reference, olive leaves, warm yellow centers, trailing narrow vine. Preserve its orientation, branching silhouette and relative flower count. REMOVE every screenshot frame line, input/panel, text, breadcrumb, UI and background. NO pink flowers, NO bow, NO animals, no added props. Full intact leafy tips with small safe margin. Detailed crisp small stepped pixel clusters, muted cream/sage/olive palette, dark olive pixel outlines. No smooth vector or blur. True transparent RGBA, no painted checkerboard. Aspect 225:259.",
+      "sha256": "56d40be1571f5f1bfb62b642ce0556ed9ca09cf875799c810028657f7d7e038b",
+      "size_bytes": 99332,
+      "source_reference_page": 1
+    },
+    {
+      "id": "S09-daisy-left-source",
+      "asset_id": "S09-daisy-left",
+      "path": "source/S09-daisy-left.png",
+      "role": "source",
+      "reference_pages": [
+        1
+      ],
+      "object": "Góc cúc trắng riêng trang01: cụm dày trên trái, cành olive ngang sang phải, dây lá mảnh rủ trái; không hoa hồng, không nơ",
+      "dimensions": [
+        1168,
+        1347
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create a newly painted standalone transparent pixel-art corner ornament using attached reference as strict guidance. Góc cúc trắng riêng trang01: cụm dày trên trái, cành olive ngang sang phải, dây lá mảnh rủ trái; không hoa hồng, không nơ. Only the outer corner botanical branch, with exactly the prominent white daisy groups and tiny white blossoms like reference, olive leaves, warm yellow centers, trailing narrow vine. Preserve its orientation, branching silhouette and relative flower count. REMOVE every screenshot frame line, input/panel, text, breadcrumb, UI and background. NO pink flowers, NO bow, NO animals, no added props. Full intact leafy tips with small safe margin. Detailed crisp small stepped pixel clusters, muted cream/sage/olive palette, dark olive pixel outlines. No smooth vector or blur. True transparent RGBA, no painted checkerboard. Aspect 225:259.",
+      "sha256": "f55ec67c0a0a67524bd2027416bac960146ad164183f76847c0adb081e6d4b29",
+      "size_bytes": 676123,
+      "source_reference_page": 1
+    },
+    {
+      "id": "S10-daisy-right",
+      "asset_id": "S10-daisy-right",
+      "path": "S10-daisy-right.webp",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1
+      ],
+      "object": "Góc cúc trắng riêng trang01: cụm dày trên phải, nhánh ngang sang trái, dây lá rủ sát phải; không hoa hồng, không nơ; không mirror",
+      "dimensions": [
+        422,
+        526
+      ],
+      "transparency": true,
+      "format": "webp",
+      "source_prompt_or_approach": "Create a newly painted standalone transparent pixel-art corner ornament using attached reference as strict guidance. Góc cúc trắng riêng trang01: cụm dày trên phải, nhánh ngang sang trái, dây lá rủ sát phải; không hoa hồng, không nơ; không mirror. Only the outer corner botanical branch, with exactly the prominent white daisy groups and tiny white blossoms like reference, olive leaves, warm yellow centers, trailing narrow vine. Preserve its orientation, branching silhouette and relative flower count. REMOVE every screenshot frame line, input/panel, text, breadcrumb, UI and background. NO pink flowers, NO bow, NO animals, no added props. Full intact leafy tips with small safe margin. Detailed crisp small stepped pixel clusters, muted cream/sage/olive palette, dark olive pixel outlines. No smooth vector or blur. True transparent RGBA, no painted checkerboard. Aspect 217:259.",
+      "sha256": "4d8e2f3e666819d07e8f6c265b35fe91088b63361fae1f8840e1d0b2fb7693ff",
+      "size_bytes": 96394,
+      "source_reference_page": 1
+    },
+    {
+      "id": "S10-daisy-right-source",
+      "asset_id": "S10-daisy-right",
+      "path": "source/S10-daisy-right.png",
+      "role": "source",
+      "reference_pages": [
+        1
+      ],
+      "object": "Góc cúc trắng riêng trang01: cụm dày trên phải, nhánh ngang sang trái, dây lá rủ sát phải; không hoa hồng, không nơ; không mirror",
+      "dimensions": [
+        1148,
+        1370
+      ],
+      "transparency": true,
+      "format": "png",
+      "source_prompt_or_approach": "Create a newly painted standalone transparent pixel-art corner ornament using attached reference as strict guidance. Góc cúc trắng riêng trang01: cụm dày trên phải, nhánh ngang sang trái, dây lá rủ sát phải; không hoa hồng, không nơ; không mirror. Only the outer corner botanical branch, with exactly the prominent white daisy groups and tiny white blossoms like reference, olive leaves, warm yellow centers, trailing narrow vine. Preserve its orientation, branching silhouette and relative flower count. REMOVE every screenshot frame line, input/panel, text, breadcrumb, UI and background. NO pink flowers, NO bow, NO animals, no added props. Full intact leafy tips with small safe margin. Detailed crisp small stepped pixel clusters, muted cream/sage/olive palette, dark olive pixel outlines. No smooth vector or blur. True transparent RGBA, no painted checkerboard. Aspect 217:259.",
+      "sha256": "2ce7b2ef747a11414834b5f89402ab7325a7f41d27d2305c710b5f4eddb9639c",
+      "size_bytes": 672708,
+      "source_reference_page": 1
+    },
+    {
+      "id": "F01-notebook-trim",
+      "asset_id": "F01-notebook-trim",
+      "path": "F01-notebook-trim.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "object": "Khung sổ bậc kép",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "f30801fe05619ccf786a90c4d6e76f19a717e16c72f67f6ded4fec9dac6424bd",
+      "size_bytes": 446,
+      "source_reference_page": 4
+    },
+    {
+      "id": "F02-gallery-trim",
+      "asset_id": "F02-gallery-trim",
+      "path": "F02-gallery-trim.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "object": "Khung gallery góc lồng",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "be8c75704ca550130e2e3c8876cc9676c7187914e6b64955292232456ca75b4c",
+      "size_bytes": 478,
+      "source_reference_page": 1
+    },
+    {
+      "id": "F03-sage-trim",
+      "asset_id": "F03-sage-trim",
+      "path": "F03-sage-trim.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        2,
+        9
+      ],
+      "object": "Viền kem panel sage",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "a71183eae3dd435613f8680afe64de6855a40f3a89245ad4c32bd725ac1f11ee",
+      "size_bytes": 532,
+      "source_reference_page": 2
+    },
+    {
+      "id": "F04-receipt-trim",
+      "asset_id": "F04-receipt-trim",
+      "path": "F04-receipt-trim.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        6
+      ],
+      "object": "Khung giấy lớn góc bậc rộng",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "73848ed3a82cd91c24343bf39fab8ccb1e6218d6aaf65d0ac3c07337e30ada19",
+      "size_bytes": 467,
+      "source_reference_page": 6
+    },
+    {
+      "id": "F05-timeline-trim",
+      "asset_id": "F05-timeline-trim",
+      "path": "F05-timeline-trim.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        8
+      ],
+      "object": "Khung parchment timeline hẹp",
+      "dimensions": [
+        96,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "e7a6abde005e6e544a016b1f3f0f31f70f827538387b3f9132a2cae5450abbe5",
+      "size_bytes": 521,
+      "source_reference_page": 8
+    },
+    {
+      "id": "I01-window",
+      "asset_id": "I01-window",
+      "path": "I01-window.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Icon cửa sổ vòm",
+      "dimensions": [
+        96,
+        112
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "d524b0bd6c7f6cbe56ba18825a7c5fd6dbced4857376c009951a2dadfc59c187",
+      "size_bytes": 728,
+      "source_reference_page": 10
+    },
+    {
+      "id": "I02-books",
+      "asset_id": "I02-books",
+      "path": "I02-books.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Icon hai sách",
+      "dimensions": [
+        112,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "67148009df8d4c0a93b03c3f79cc75fd40e384a563895c67c650cc85c4c0456a",
+      "size_bytes": 622,
+      "source_reference_page": 10
+    },
+    {
+      "id": "I03-cup",
+      "asset_id": "I03-cup",
+      "path": "I03-cup.svg",
+      "role": "runtime-candidate",
+      "reference_pages": [
+        10
+      ],
+      "object": "Icon tách",
+      "dimensions": [
+        112,
+        96
+      ],
+      "transparency": true,
+      "format": "svg",
+      "source_prompt_or_approach": "New hand-authored stepped SVG; no raster trace/copy; reference corner geometry approximate. Frames use 32px 9-slice without fill.",
+      "sha256": "af0ca89daa8ce697d4eecbc01a4c78e4f9c3d9b560d6875e6df1291d477658a2",
+      "size_bytes": 614,
+      "source_reference_page": 10
+    }
+  ]
+}

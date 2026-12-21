@@ -1,0 +1,45 @@
+/* All operational routes use V2 surfaces; existing controlled forms keep their guards. */
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell){max-width:none;width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#2b3828;min-width:0;font:inherit}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) :is(h1,h2,h3){color:#35452f;line-height:1.35}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) h1{font-family:var(--font-body);font-size:clamp(1.35rem,2vw,1.85rem);margin:0 0 12px}
+.backoffice :is(.manager-shell__header,.staff-heading,.admin-shell__header){padding:0 0 18px;margin:0;border:0;display:flex;gap:16px;align-items:start;justify-content:space-between;background:transparent}
+.backoffice :is(.manager-shell__header,.staff-heading,.admin-shell__header)>a{display:none}
+.backoffice :is(.manager-shell__eyebrow,.staff-eyebrow,.admin-eyebrow){color:#78573e;font-size:10px;letter-spacing:.1em}
+.backoffice :is(.manager-shell__nav,.workspace-section-nav,.admin-shell>nav){display:flex;flex-wrap:wrap;gap:6px;border:0;padding:10px 0;margin:0 0 18px}
+.backoffice :is(.manager-shell__nav,.workspace-section-nav,.admin-shell>nav) a{border:1px solid #a3ad8a;background:#fff9e9;color:#35452f;padding:8px 14px;text-decoration:none;font-size:12px}
+.backoffice :is(.manager-shell__nav,.workspace-section-nav,.admin-shell>nav) a[aria-current=page]{background:#405730;color:#fff9e9}
+.backoffice :is(.manager-products,.manager-units,.manager-card,.manager-product-detail,.staff-identity,.staff-module,.admin-filter,.audit-filter,.admin-detail-section){padding:20px;margin-bottom:16px;border:1px solid #b0b892;border-radius:0;background:var(--ui-surface);box-shadow:none}
+.backoffice :is(.manager-products__header,.manager-units>header){border-bottom:1px solid #ded9bd;padding-bottom:14px;margin-bottom:14px;gap:16px;flex-wrap:wrap}
+.backoffice :is(.manager-category-list,.manager-product-list,.admin-user-list){display:block;border:1px solid #c1c5a6;background:#fffdf4;margin-top:16px}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card){display:grid;grid-template-columns:minmax(180px,1.5fr) minmax(140px,1fr) auto;gap:16px;align-items:center;padding:14px 16px;margin:0;border:0;border-bottom:1px solid #e1ddc7;border-radius:0;background:transparent;box-shadow:none}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card):last-child{border-bottom:0}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card):hover{background:#f1f1df}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card) :is(h2,h3,p,dl){margin:0;font-size:13px}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card) dl{display:flex;flex-wrap:wrap;gap:16px}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card) dt{font-size:10px;color:#586448}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card) dd{margin:0}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) :is(input:not([type=checkbox]):not([type=radio]),select,textarea){border:1px solid #8d9c72;border-radius:var(--ui-radius);background:var(--ui-surface);color:#2b3828;padding:8px 10px;min-height:var(--ui-control-height);max-width:100%;box-sizing:border-box;font:inherit}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) :is(.button,button:not(.bo-btn)){font:inherit;border:1px solid #87966c;border-radius:var(--ui-radius);box-shadow:none;min-height:var(--ui-control-height);padding:8px 14px;cursor:pointer}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) .button--primary{background:#405730;color:#fff9e9}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) .button--secondary{background:#f5f0dc;color:#35452f}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) :is(button:disabled,.button[aria-disabled=true]){cursor:not-allowed;opacity:.6}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #536c36;outline-offset:3px}
+.backoffice :is(.manager-category-form,.manager-product-edit,.manager-variant-form,.manager-image-form){border:1px solid #b6bd98;border-radius:0;background:#f1f0dc;padding:20px;max-width:100%;box-shadow:none}
+.backoffice :is(.manager-pagination,.admin-pagination){display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:18px 0 0}
+.backoffice :is(.manager-unit-table,.manager-shell table,.admin-shell table){width:100%;border-collapse:collapse;background:#fffdf4;font-size:12px}
+.backoffice :is(.manager-unit-table,.manager-shell table,.admin-shell table) :is(td,th){border-bottom:1px solid #ded9bf;padding:12px;text-align:left;overflow-wrap:anywhere}
+.backoffice :is(.manager-unit-table,.manager-shell table,.admin-shell table) th{background:#ecebd8;color:#455638}
+.backoffice .manager-overview__shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.backoffice .manager-overview__shortcut{padding:20px;border:1px solid #b5bd98;background:#fff9e9;box-shadow:none;border-radius:0}
+.backoffice :is(.manager-edit-actions,.manager-detail-actions){display:flex;flex-wrap:wrap;gap:10px}
+.backoffice :is(.manager-shell,.staff-shell,.admin-shell) [hidden]{display:none!important}
+@media(max-width:700px){.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card){grid-template-columns:minmax(0,1fr);gap:10px}.backoffice :is(.manager-products,.manager-card,.manager-units,.manager-product-detail){padding:14px}.backoffice .manager-overview__shortcuts{grid-template-columns:minmax(0,1fr)}.backoffice :is(.manager-shell__header,.staff-heading,.admin-shell__header){flex-direction:column}}
+.backoffice .bo-brand{text-decoration:none}
+.backoffice :is(.staff-card,.mvp-card,.admin-card){border:1px solid #b0b892;border-radius:0;background:#fff9e9;padding:18px;box-shadow:none}
+.backoffice :is(.staff-cards,.mvp-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.backoffice :is(.manager-category-row,.manager-product-row,.admin-user-card) :is(h2,h3){font-family:"Be Vietnam Pro",sans-serif;font-size:14px;font-weight:700}
+@media(max-width:700px){.backoffice :is(.staff-cards,.mvp-grid){grid-template-columns:minmax(0,1fr)}}
+
+.backoffice .bo-brand > span { flex-shrink: 0; }
+.backoffice .bo-brand strong { font-size: clamp(1.4rem, 2vw, 1.85rem); line-height: 1; }
+.backoffice .bo-page-title > h1 + p { color: var(--bo-muted); font-size: .875rem; }

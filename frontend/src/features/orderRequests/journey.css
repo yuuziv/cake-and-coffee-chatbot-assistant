@@ -1,0 +1,85 @@
+.customer-journey { max-width: 74rem; margin-inline: auto; overflow-wrap: anywhere; }
+.journey-columns { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; margin-block: 16px; }
+.journey-card, .journey-banner { padding: var(--space-4); border: 1px solid #a6ad8a; border-radius: var(--customer-card-radius); background: #f9f5e7; min-width: 0; }
+.journey-banner { background: #edf1db; margin-block: 12px; }
+/* Customer order history */
+.journey-list-tools { display: grid; gap: var(--space-3); margin-bottom: var(--space-4); }
+.journey-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.customer-journey .journey-filters button {
+ min-height: 44px;
+ margin: 0;
+ padding: 6px 12px;
+ border: 1px solid #9fa77f;
+ border-radius: 8px;
+ background: #faf5e5;
+ color: #3e4b2f;
+ font: 600 .85rem/1.35 var(--font-body);
+}
+.customer-journey .journey-filters button[aria-pressed="true"] { border-color: #3b502e; background: #3b502e; color: #fff9e9; }
+.journey-search { width: min(100%, 27rem); }
+.journey-search input { width: 100%; }
+.journey-list-message { text-align: center; }
+.journey-order-table {
+ width: 100%;
+ border: 1px solid #b7bc98;
+ border-spacing: 0;
+ border-radius: var(--customer-card-radius);
+ background: var(--color-surface);
+ font-size: .875rem;
+ line-height: 1.5;
+}
+.journey-order-table :is(th, td) { padding: 12px; vertical-align: middle; text-align: start; }
+.journey-order-table thead th { background: #e9eed7; color: #35452b; }
+.journey-order-table thead th:first-child { border-start-start-radius: 11px; }
+.journey-order-table thead th:last-child { border-start-end-radius: 11px; }
+.journey-order-table tbody :is(th, td) { border-top: 1px solid #dbddc4; }
+.journey-order-table tbody tr:focus-within,
+.journey-order-table tbody tr:hover { background: #f4f3df; }
+.journey-order-summary { width: 30%; }
+.journey-order-code { display: block; margin-bottom: 3px; color: #556142; font-size: .78rem; font-weight: 500; }
+.journey-order-date, .journey-order-total { font-variant-numeric: tabular-nums; }
+.journey-order-table .journey-order-total { font-weight: 600; }
+.journey-order-table .journey-order-action { text-align: end; }
+.journey-order-action a {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ min-height: var(--customer-target);
+ padding-inline: var(--space-2);
+ color: #354e2b;
+ font-weight: 700;
+ white-space: nowrap;
+}
+.journey-order-action svg { width: 16px; height: 16px; flex: none; }
+.journey-mobile-label { display: none; }
+@media (max-width: 800px) {
+ .journey-order-table { display: block; border: 0; background: transparent; }
+ .journey-order-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ .journey-order-table tbody { display: grid; gap: 12px; }
+ .journey-order-table tbody tr {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #b7bc98;
+  border-radius: var(--customer-card-radius);
+  background: var(--color-surface);
+ }
+ .journey-order-table tbody :is(th, td) { min-width: 0; padding: 0; border: 0; }
+ .journey-order-summary { grid-column: 1 / -1; width: auto; }
+ .journey-mobile-label { display: block; margin-bottom: 3px; color: #556142; font-size: .75rem; }
+ .journey-order-table .journey-order-action { grid-column: 1 / -1; border-top: 1px solid #dbddc4; }
+}
+.journey-timeline { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.journey-timeline li { border: 1px solid #a6ad8a; border-radius: 20px; padding: 5px 10px; }
+.journey-timeline [data-complete]::before { content: "✓ "; }
+.journey-timeline [aria-current] { background: #dfe7c1; font-weight: bold; }
+@media (max-width: 700px) { .journey-columns { grid-template-columns: 1fr; } }
+.journey-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.journey-facts div { display: grid; gap: 4px; border: 1px solid #c3cba7; border-radius: 8px; padding: 8px; }
+.journey-card td small { display: block; }
+.administrative-picker { border: 1px solid #a6ad8a; border-radius: 8px; min-width: 0; padding: 12px; }
+.delivery-cod strong { font-size: 1.375rem; }
+@media (max-width: 420px) {
+ .customer-journey .shopping-steps li > :is(a, span) { min-height: 60px; padding: 4px; font-size: 12px; gap: 4px; text-align: center; }
+}

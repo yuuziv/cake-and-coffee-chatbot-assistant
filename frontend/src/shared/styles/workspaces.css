@@ -1,0 +1,84 @@
+/* Shared working surfaces; customer artwork and business-state behavior stay unchanged. */
+:is(.manager-shell, .staff-shell, .admin-shell) {
+  --workspace-line: #bcc3a4;
+  --workspace-ink: #304126;
+  --workspace-muted: #53643e;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.staff-shell { border: 6px double #7c8557; border-radius: 0; }
+:is(.manager-shell, .staff-shell, .admin-shell) :is(h1, h2, h3, h4) { line-height: 1.3; }
+:is(.manager-shell, .staff-shell, .admin-shell) :is(header > div, dl > div, fieldset, form) { min-width: 0; }
+:is(.manager-shell, .staff-shell, .admin-shell) dd { overflow-wrap: anywhere; }
+:is(.manager-shell, .staff-shell, .admin-shell) :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 2px solid #80885e;
+  border-radius: 4px;
+  background: #fffdf4;
+  color: var(--workspace-ink);
+  font: inherit;
+}
+.manager-category-form select { display: block; width: 100%; margin-top: 6px; }
+.manager-category-form label[for] { margin-bottom: 6px; }
+.manager-product-edit label:has(> input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+.manager-product-edit input[type="checkbox"] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+:is(.manager-shell, .staff-shell, .admin-shell) :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #53643e;
+  outline-offset: 4px;
+}
+:is(.manager-shell, .staff-shell, .admin-shell) .button {
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+:is(.manager-shell, .staff-shell, .admin-shell) :is(button, input, select, textarea):disabled {
+  cursor: not-allowed;
+}
+:is(.manager-shell, .staff-shell, .admin-shell) [role="alert"] {
+  padding: 14px 16px;
+  border-left: 4px solid #993c30;
+  background: #fff0e9;
+  color: #80362d;
+}
+.workspace-form-help, .workspace-readonly {
+  padding: 14px 16px;
+  border-left: 4px solid #7c8557;
+  background: #edf0e1;
+}
+.workspace-field-help { color: var(--workspace-muted); font-size: 14px; }
+.workspace-section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 20px; }
+.workspace-section-nav a {
+  padding: 8px 14px;
+  border: 1px solid var(--workspace-line);
+  background: #edf0e1;
+  font-weight: 600;
+}
+.staff-card h3 { scroll-margin-top: 24px; }
+.admin-permissions code { white-space: normal; overflow-wrap: anywhere; }
+.manager-detail-meta { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.manager-status { display: inline-block; padding: 2px 8px; background: #edf0e1; border: 1px solid #bcc3a4; }
+.manager-status--draft, .manager-status--unpublished { color: #80503f; background: #f3ead8; border-color: #d5c695; }
+@media (max-width: 720px) {
+  .manager-products, .manager-product-detail { padding: 14px; }
+  .manager-product-edit, .manager-category-form { padding: 14px; }
+  .manager-pagination { flex-wrap: wrap; gap: 10px; }
+  .manager-detail-actions, .manager-edit-actions { align-items: stretch; }
+  .manager-detail-actions > .button, .manager-edit-actions > .button { flex: 1 1 auto; }
+  .manager-variant-card header { flex-wrap: wrap; gap: 8px; }
+  .manager-variant-card strong { white-space: normal; }
+}
